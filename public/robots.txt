@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: Replace with your live Vercel URL after deployment
+Sitemap: https://TODO-YOUR-PORTFOLIO.vercel.app/sitemap.xml

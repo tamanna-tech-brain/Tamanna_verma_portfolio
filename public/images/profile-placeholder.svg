@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-labelledby="profile-placeholder-title">
+  <title id="profile-placeholder-title">Tamanna Verma Portrait Placeholder</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d131a" />
+      <stop offset="100%" stop-color="#13202a" />
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bgGrad)" />
+  <rect width="400" height="400" rx="28" fill="url(#glowGrad)" />
+  <g stroke="#10b981" stroke-opacity="0.14" stroke-width="1">
+    <path d="M0 100 H400 M0 200 H400 M0 300 H400" />
+    <path d="M100 0 V400 M200 0 V400 M300 0 V400" />
+  </g>
+  <circle cx="200" cy="148" r="54" fill="#182734" stroke="#34d399" stroke-opacity="0.55" stroke-width="2" />
+  <path d="M106 322 C112 252 152 222 200 222 C248 222 288 252 294 322" fill="#182734" stroke="#34d399" stroke-opacity="0.45" stroke-width="2" />
+  <text x="200" y="162" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#ecfdf5" letter-spacing="2">TV</text>
+  <rect x="64" y="336" width="272" height="32" rx="16" fill="#0f172a" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.35" />
+  <text x="200" y="357" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#a7f3d0">TODO: /public/images/profile.jpg</text>
+</svg>

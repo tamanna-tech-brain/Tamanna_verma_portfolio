@@ -1,0 +1,156 @@
+[
+  {
+    "id": "nagrik-sathi",
+    "title": "Nagrik Sathi",
+    "subtitle": "Government Scheme Discovery Platform",
+    "featured": true,
+    "role": "Team Lead",
+    "status": "Live",
+    "outcome": "Citizen-facing platform to discover government schemes and check eligibility, with AI-assisted matching and an offline rule-based fallback.",
+    "description": "Flagship full-stack platform led end-to-end to help citizens locate relevant government schemes, verify eligibility, and access verified guidance even when external AI services are unavailable.",
+    "highlights": [
+      "OTP-based user authentication flow",
+      "Downloadable PDF scheme handouts for citizen access",
+      "Operator analytics dashboard showing citizens served, top queried schemes, and state-wise distribution",
+      "AI-assisted scheme matching with an automatic offline rule-based fallback if the AI service fails"
+    ],
+    "tech": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "OTP Auth",
+      "PDF Export",
+      "Rule-Based AI Fallback"
+    ],
+    "liveUrl": "https://nagariksaathi.onrender.com",
+    "apiUrl": null,
+    "sourceUrl": "TODO",
+    "screenshots": [
+      {
+        "src": null,
+        "caption": "TODO: Add Nagrik Sathi UI & operator dashboard screenshots in public/images/projects/"
+      }
+    ]
+  },
+  {
+    "id": "krishipool",
+    "title": "KrishiPool",
+    "subtitle": "AgriTech Equipment-Sharing Platform",
+    "featured": false,
+    "role": "Team Lead",
+    "status": "Live",
+    "outcome": "MERN platform connecting farmers for peer-to-peer farm equipment sharing and mandi logistics coordination.",
+    "description": "Led development on a MERN-stack agricultural marketplace enabling farmers to share farm equipment peer-to-peer and coordinate mandi logistics through a dedicated client and API deployment.",
+    "highlights": [
+      "Peer-to-peer farm equipment sharing workflows for farmers",
+      "Mandi logistics coordination features",
+      "Decoupled frontend and backend REST API architecture"
+    ],
+    "tech": [
+      "MongoDB",
+      "Express",
+      "React",
+      "Node.js"
+    ],
+    "liveUrl": "https://krishipool.onrender.com",
+    "apiUrl": "https://krishipool-api.onrender.com",
+    "sourceUrl": "TODO",
+    "screenshots": [
+      {
+        "src": null,
+        "caption": "TODO: Add KrishiPool application screenshot"
+      }
+    ]
+  },
+  {
+    "id": "shopkeeper-management",
+    "title": "Shopkeeper Management",
+    "subtitle": "TODO: Add short project subtitle",
+    "featured": false,
+    "role": "TODO",
+    "status": "Live",
+    "outcome": "TODO: Add one-line project outcome — full-stack shopkeeper management web app with backend API and cloud bucket image storage.",
+    "description": "TODO: Add detailed description for Shopkeeper Management. Deployed with a Vercel frontend, Render backend service, and cloud bucket storage for uploaded images.",
+    "highlights": [
+      "Dedicated Vercel client and Render backend API service",
+      "Image uploads backed by cloud bucket storage",
+      "TODO: Add specific workflows, database details, and measurable outcomes"
+    ],
+    "tech": [
+      "Full Stack",
+      "REST API",
+      "Cloud Storage",
+      "TODO: Confirm Stack"
+    ],
+    "liveUrl": "https://shopkeeper-management.vercel.app",
+    "apiUrl": "https://shopkeeper-backend-f7ev.onrender.com",
+    "sourceUrl": "https://github.com/tamanna-tech-brain/Shopkeeper_management",
+    "screenshots": [
+      {
+        "src": null,
+        "caption": "TODO: Add Shopkeeper Management screenshot"
+      }
+    ]
+  },
+  {
+    "id": "youtube-backend-clone",
+    "title": "YouTube Backend Clone",
+    "subtitle": "Video Platform REST API",
+    "featured": false,
+    "role": "Individual",
+    "status": "Live",
+    "outcome": "REST APIs for video upload, authentication, comments, likes, and subscriptions, thoroughly tested with Postman.",
+    "description": "Individual backend engineering project implementing core video-hosting APIs using Node.js, Express, and MongoDB with structured endpoint testing in Postman.",
+    "highlights": [
+      "Video upload and user authentication REST endpoints",
+      "Social engagement APIs for comments, likes, and channel subscriptions",
+      "API contracts validated using Postman test collections"
+    ],
+    "tech": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST API",
+      "Postman"
+    ],
+    "liveUrl": "https://youtube-clone-coral-alpha.vercel.app",
+    "apiUrl": "https://youtube-clone-7mgu.onrender.com/api",
+    "sourceUrl": "TODO",
+    "screenshots": [
+      {
+        "src": null,
+        "caption": "TODO: Add YouTube Backend Clone API/client screenshot"
+      }
+    ]
+  },
+  {
+    "id": "campusbite",
+    "title": "CampusBite",
+    "subtitle": "College Canteen Pre-Order Platform",
+    "featured": false,
+    "role": "TODO",
+    "status": "In Progress",
+    "outcome": "MERN college canteen pre-order platform featuring real-time order tracking.",
+    "description": "In-progress MERN application designed to streamline campus canteen ordering with pre-order scheduling and real-time order tracking.",
+    "highlights": [
+      "Campus canteen pre-order workflow",
+      "Real-time order status tracking",
+      "Active development — live deployment link pending"
+    ],
+    "tech": [
+      "MongoDB",
+      "Express",
+      "React",
+      "Node.js"
+    ],
+    "liveUrl": null,
+    "apiUrl": null,
+    "sourceUrl": "TODO",
+    "screenshots": [
+      {
+        "src": null,
+        "caption": "TODO: Add CampusBite design or prototype preview"
+      }
+    ]
+  }
+]

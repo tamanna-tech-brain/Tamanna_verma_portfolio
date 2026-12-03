@@ -1,0 +1,51 @@
+{
+  "experience": [
+    {
+      "id": "cisco-aicte-internship",
+      "role": "AI Virtual Intern",
+      "organization": "Cisco Networking Academy x AICTE",
+      "period": "Jun – Aug 2026",
+      "type": "Virtual Internship",
+      "summary": "Completed the Cisco Networking Academy x AICTE AI Virtual Internship covering practical AI concepts and data-driven workflows.",
+      "highlights": [
+        "Trained on AI fundamentals and applied workflows through Cisco Networking Academy x AICTE",
+        "TODO: Add 1–2 concrete outcomes or projects built during the virtual internship"
+      ],
+      "tags": ["AI Foundations", "Data Analytics", "Cisco x AICTE"]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "nasscom-vibe-coding-gold",
+      "title": "Vibe Coding — 100% Gold",
+      "issuer": "NASSCOM FutureSkills Prime",
+      "date": "Sep 2026",
+      "badge": "100% Gold",
+      "description": "Awarded 100% Gold recognition in NASSCOM FutureSkills Prime Vibe Coding (AI Assisted Application Development)."
+    },
+    {
+      "id": "decode-sih-iiit-delhi",
+      "title": "Decode SIH",
+      "issuer": "IIIT Delhi",
+      "date": "TODO",
+      "badge": "Participant",
+      "description": "Hackathon participant at Decode SIH hosted by IIIT Delhi."
+    },
+    {
+      "id": "buildverse-hackathon",
+      "title": "BuildVerse",
+      "issuer": "BuildVerse Hackathon",
+      "date": "TODO",
+      "badge": "Participant",
+      "description": "Hackathon participant at BuildVerse."
+    },
+    {
+      "id": "gdg-hackathon",
+      "title": "GDG Hackathon",
+      "issuer": "Google Developer Groups (GDG)",
+      "date": "TODO",
+      "badge": "Participant",
+      "description": "Hackathon participant at GDG Hackathon."
+    }
+  ]
+}

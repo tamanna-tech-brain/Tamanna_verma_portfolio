@@ -1,0 +1,65 @@
+[
+  {
+    "id": "nasscom-vibe-coding",
+    "title": "Vibe Coding: AI Assisted Application Development",
+    "issuer": "NASSCOM FutureSkills Prime",
+    "date": "Sep 2026",
+    "badge": "100% Gold",
+    "image": "TODO",
+    "credentialUrl": "TODO"
+  },
+  {
+    "id": "nasscom-acquiring-data",
+    "title": "Acquiring Data",
+    "issuer": "NASSCOM FutureSkills Prime",
+    "date": "Oct 2026",
+    "badge": null,
+    "image": "TODO",
+    "credentialUrl": "TODO"
+  },
+  {
+    "id": "cisco-data-analytics",
+    "title": "Data Analytics Essentials",
+    "issuer": "Cisco Networking Academy",
+    "date": "May 2026",
+    "badge": null,
+    "image": "TODO",
+    "credentialUrl": "TODO"
+  },
+  {
+    "id": "cisco-modern-ai",
+    "title": "Introduction to Modern AI",
+    "issuer": "Cisco Networking Academy",
+    "date": "May 2026",
+    "badge": null,
+    "image": "TODO",
+    "credentialUrl": "TODO"
+  },
+  {
+    "id": "cisco-apply-ai-reviews",
+    "title": "Apply AI: Analyze Customer Reviews",
+    "issuer": "Cisco Networking Academy",
+    "date": "May 2026",
+    "badge": null,
+    "image": "TODO",
+    "credentialUrl": "TODO"
+  },
+  {
+    "id": "gfg-python-6-week",
+    "title": "Python Programming 6-Week Course",
+    "issuer": "GeeksforGeeks",
+    "date": "TODO",
+    "badge": null,
+    "image": "TODO",
+    "credentialUrl": "TODO"
+  },
+  {
+    "id": "cisco-aicte-ai-internship-cert",
+    "title": "Cisco-AICTE AI Virtual Internship",
+    "issuer": "Cisco Networking Academy x AICTE",
+    "date": "Jun – Aug 2026",
+    "badge": "Internship",
+    "image": "TODO",
+    "credentialUrl": "TODO"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "heading": "Technical Skills",
+  "subtitle": "Honest proficiency overview — practical technologies shipped in projects alongside core CS fundamentals.",
+  "categories": [
+    {
+      "id": "languages",
+      "name": "Languages",
+      "items": [
+        { "name": "JavaScript", "level": "Core" },
+        { "name": "Java", "level": "Core" },
+        { "name": "Python", "level": "Working Knowledge" }
+      ]
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend",
+      "items": [
+        { "name": "React", "level": "Project Stack" },
+        { "name": "HTML", "level": "Project Stack" },
+        { "name": "CSS", "level": "Project Stack" }
+      ]
+    },
+    {
+      "id": "backend",
+      "name": "Backend & Auth",
+      "items": [
+        { "name": "Node.js", "level": "Primary Focus" },
+        { "name": "Express", "level": "Primary Focus" },
+        { "name": "REST APIs", "level": "Primary Focus" },
+        { "name": "JWT / OTP Auth", "level": "Applied" }
+      ]
+    },
+    {
+      "id": "database",
+      "name": "Database",
+      "items": [
+        { "name": "MongoDB", "level": "Project Stack" },
+        { "name": "Mongoose", "level": "Project Stack" }
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "Tools",
+      "items": [
+        { "name": "Git", "level": "Daily Workflow" },
+        { "name": "GitHub", "level": "Daily Workflow" },
+        { "name": "Postman", "level": "API Testing" }
+      ]
+    },
+    {
+      "id": "fundamentals",
+      "name": "CS Fundamentals",
+      "items": [
+        { "name": "OOP", "level": "Foundation" },
+        { "name": "DBMS", "level": "Foundation" },
+        { "name": "DSA in Java", "level": "Foundation" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "name": "Tamanna Verma",
+  "initials": "TV",
+  "location": "Bhopal, India",
+  "statusBadge": "Open to Software, Backend & AI/ML Internships",
+  "headline": "Third-year B.Tech (AI & Data Science) student building reliable backend APIs, MERN platforms, and AI-assisted systems.",
+  "rotatingRoles": [
+    "Software Engineer Intern",
+    "Backend Developer",
+    "AI / ML Intern"
+  ],
+  "availability": "Seeking Software Engineer, Backend Developer, or AI/ML Intern roles (remote or on-site).",
+  "education": {
+    "degree": "B.Tech in Artificial Intelligence & Data Science",
+    "institution": "LNCT Group of Colleges, Bhopal",
+    "year": "Third Year",
+    "expectedGraduation": "2028"
+  },
+  "about": {
+    "heading": "About Me",
+    "summary": "I am a third-year B.Tech AI & Data Science student at LNCT Group of Colleges, Bhopal, focused on shipping dependable backend architectures, full-stack MERN applications, and AI-assisted workflows that fail gracefully.",
+    "paragraphs": [
+      "From leading teams on Nagrik Sathi and KrishiPool to designing standalone REST APIs verified with Postman, I focus on clear data modeling, authentication flows, and resilient fallback paths — like pairing AI-assisted scheme matching with an offline rule-based engine.",
+      "Alongside academic foundations in OOP, DBMS, and DSA in Java, I have completed the Cisco Networking Academy x AICTE AI Virtual Internship and earned a 100% Gold score in NASSCOM FutureSkills Prime Vibe Coding."
+    ],
+    "quickFacts": [
+      {
+        "label": "Degree",
+        "value": "B.Tech AI & Data Science (Expected 2028)"
+      },
+      {
+        "label": "Institution",
+        "value": "LNCT Group of Colleges, Bhopal"
+      },
+      {
+        "label": "Target Roles",
+        "value": "SWE · Backend Developer · AI/ML Intern"
+      },
+      {
+        "label": "Leadership",
+        "value": "Team Lead — Nagrik Sathi & KrishiPool"
+      }
+    ]
+  },
+  "photo": {
+    "src": "/images/profile-placeholder.svg",
+    "targetPath": "/images/profile.jpg",
+    "alt": "Tamanna Verma portrait placeholder",
+    "isPlaceholder": true,
+    "todo": "TODO: Save your portrait photo at public/images/profile.jpg and update photo.src to '/images/profile.jpg' and isPlaceholder to false."
+  },
+  "resume": {
+    "url": "/Tamanna_Verma_Resume.pdf",
+    "fileName": "Tamanna_Verma_Resume.pdf",
+    "ready": false,
+    "todo": "TODO: Add your resume PDF at public/Tamanna_Verma_Resume.pdf and set resume.ready to true in src/data/profile.json."
+  },
+  "contact": {
+    "heading": "Get in Touch",
+    "subtitle": "Open to Software Engineer, Backend Developer, and AI/ML Internship interviews and technical discussions.",
+    "email": {
+      "userParts": ["TODO_EMAIL_USER"],
+      "domainParts": ["TODO_EMAIL_DOMAIN", "com"],
+      "isTodo": true,
+      "todo": "TODO: Replace email.userParts and email.domainParts with your real email segments and set isTodo to false."
+    },
+    "note": "Email is obfuscated in the DOM to prevent automated scraping."
+  },
+  "socials": {
+    "github": {
+      "label": "GitHub",
+      "username": "tamanna-tech-brain",
+      "url": "https://github.com/tamanna-tech-brain"
+    },
+    "linkedin": {
+      "label": "LinkedIn",
+      "username": "tamanna-verma-19439a388",
+      "url": "https://linkedin.com/in/tamanna-verma-19439a388"
+    }
+  },
+  "navigation": [
+    { "id": "hero", "label": "Home" },
+    { "id": "about", "label": "About" },
+    { "id": "projects", "label": "Projects" },
+    { "id": "skills", "label": "Skills" },
+    { "id": "github", "label": "GitHub" },
+    { "id": "certificates", "label": "Certificates" },
+    { "id": "experience", "label": "Experience" },
+    { "id": "contact", "label": "Contact" }
+  ],
+  "seo": {
+    "siteUrl": "https://TODO-YOUR-PORTFOLIO.vercel.app",
+    "title": "Tamanna Verma — Software, Backend & AI/ML Engineer",
+    "description": "Portfolio of Tamanna Verma, third-year B.Tech AI & Data Science student at LNCT Bhopal seeking Software Engineer, Backend Developer, and AI/ML Intern roles."
+  }
+}
