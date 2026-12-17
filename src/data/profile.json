@@ -59,10 +59,9 @@
     "heading": "Get in Touch",
     "subtitle": "Open to Software Engineer, Backend Developer, and AI/ML Internship interviews and technical discussions.",
     "email": {
-      "userParts": ["TODO_EMAIL_USER"],
-      "domainParts": ["TODO_EMAIL_DOMAIN", "com"],
-      "isTodo": true,
-      "todo": "TODO: Replace email.userParts and email.domainParts with your real email segments and set isTodo to false."
+      "userParts": ["tamannaverma7389"],
+      "domainParts": ["gmail", "com"],
+      "isTodo": false
     },
     "note": "Email is obfuscated in the DOM to prevent automated scraping."
   },
@@ -89,7 +88,7 @@
     { "id": "contact", "label": "Contact" }
   ],
   "seo": {
-    "siteUrl": "https://TODO-YOUR-PORTFOLIO.vercel.app",
+    "siteUrl": "https://tamanna-portfolio-phi.vercel.app",
     "title": "Tamanna Verma — Software, Backend & AI/ML Engineer",
     "description": "Portfolio of Tamanna Verma, third-year B.Tech AI & Data Science student at LNCT Bhopal seeking Software Engineer, Backend Developer, and AI/ML Intern roles."
   }

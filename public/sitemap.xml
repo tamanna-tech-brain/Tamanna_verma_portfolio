@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- TODO: Replace TODO-YOUR-PORTFOLIO.vercel.app with your deployed Vercel domain -->
   <url>
-    <loc>https://TODO-YOUR-PORTFOLIO.vercel.app/</loc>
+    <loc>https://tamanna-portfolio-phi.vercel.app/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
